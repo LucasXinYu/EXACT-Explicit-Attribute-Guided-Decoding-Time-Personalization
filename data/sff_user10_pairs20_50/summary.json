@@ -1,0 +1,27 @@
+{
+  "dataset": "openai/summarize_from_feedback",
+  "config": "comparisons",
+  "split": "train",
+  "seed": 42,
+  "num_users": 10,
+  "min_pairs": 20,
+  "max_pairs": 50,
+  "train_ratio": 0.8,
+  "selected_users": [
+    "thott7XepukYSbOL2QgSlyXd0rgHvr",
+    "bt1XW9PqRFCxDMGJ3V8V32AyyojIrE",
+    "RgH765FRFOQZNXPAK7ZzTlIAnj8UD2",
+    "d8YBBtVzdVnMLZuzqg88ES4klUw4u7",
+    "zKV8BFGy60O0q7102ALF84S6Jo5i4q",
+    "7ohpEDc6oqdYm2So8i7IrCrArikSRy",
+    "uvzut5OK2bvei9zoCDdktcfLENYioY",
+    "Jxv4hxfb9zTVa5nsMDFlnjSX5LZ8MK",
+    "FCzllSEpfOHCBBEJqq4VeHRQR5JdoX",
+    "CWeeTOZM4EpC1qQLUXnIpHf2S2ksxt"
+  ],
+  "counts": {
+    "train_comparisons": 390,
+    "test_comparisons": 101
+  },
+  "note": "Per-user total pairs are controlled in [min_pairs, max_pairs] by sampling prompt subsets and trimming pairs; prompt-level split avoids leakage."
+}

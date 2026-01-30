@@ -1,0 +1,19 @@
+numpy>=1.24
+tqdm>=4.66
+requests>=2.31
+jinja2>=3.1
+
+# HF / LLM
+transformers>=4.44
+accelerate>=0.33
+sentence-transformers>=3.0
+scikit-learn>=1.3
+
+# Reward modeling
+peft>=0.12
+
+# Data split utility (optional)
+datasets>=2.20
+pandas>=2.1
+huggingface_hub>=0.24
+pyarrow>=16.0

@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+venv/
+.env/
+
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment artifacts
+outputs/
+wandb/
+*.log
+
+# Model / checkpoint artifacts
+*.pt
+*.bin
+*.safetensors
